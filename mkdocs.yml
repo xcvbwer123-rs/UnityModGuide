@@ -1,0 +1,78 @@
+site_name: TODO-Name
+site_description: TODO-Description
+site_author: xcvbwer123
+
+theme:
+  name: material
+  language: ko
+  font: false
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: 어두운 테마로 전환
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: light-blue
+      toggle:
+        icon: material/brightness-4
+        name: 밝은 테마로 전환
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 홈: index.md
+  - 시작하기:
+    - Mono와 IL2CPP: getting_started/mono_il2cpp.md
+    - 필요한 도구 설치: getting_started/tool_install.md
+    - 게임 분석 준비: getting_started/inspection_ready.md
+  - Mono 코드 분석:
+    - dnSpyEx로 게임 코드 열기: mono_inspection/mono_started.md
+    - 원하는 클래스와 메서드 찾기: mono_inspection/search_code.md
+  - IL2CPP 코드 분석:
+    - todo: il2cpp_inspection/il2cpp_started.md
