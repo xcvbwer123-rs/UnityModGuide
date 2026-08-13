@@ -1,0 +1,12 @@
+:root {
+  --md-text-font: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --md-code-font: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+}
+
+.md-typeset {
+  line-height: 1.75;
+}
+
+.md-typeset code {
+  word-break: normal;
+}
