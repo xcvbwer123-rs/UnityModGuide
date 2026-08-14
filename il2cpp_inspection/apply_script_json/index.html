@@ -13,8 +13,10 @@
       
       
       
-        <link rel="prev" href="../../mono_inspection/search_code/">
+        <link rel="prev" href="../load_py_scripts/">
       
+      
+        <link rel="next" href="../search_code/">
       
       
         
@@ -25,7 +27,7 @@
     
     
       
-        <title>todo - TODO-Name</title>
+        <title>script.json 적용하기 - TODO-Name</title>
       
     
     
@@ -72,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#todo" class="md-skip">
+        <a href="#scriptjson" class="md-skip">
           콘텐츠로 이동
         </a>
       
@@ -106,7 +108,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              todo
+              script.json 적용하기
             
           </span>
         </div>
@@ -270,7 +272,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="./" class="md-tabs__link">
+        <a href="../dumper/" class="md-tabs__link">
           
   
   
@@ -661,6 +663,90 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../dumper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Il2CppDumper로 분석 정보 추출하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../load_to_ghidra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ghidra에 GameAssembly.dll 불러오기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../load_py_scripts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Il2CppDumper 스크립트 등록하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -673,6 +759,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    script.json 적용하기
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -680,7 +784,7 @@
   <span class="md-ellipsis">
     
   
-    todo
+    script.json 적용하기
   
 
     
@@ -690,6 +794,97 @@
 
       </a>
       
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ghidrapy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ghidra.py 실행하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scriptjson_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        script.json 선택하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        적용 결과 확인하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        함수 이름이 Functions에 보이지 않는 경우
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../search_code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    원하는 함수 찾기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -722,6 +917,58 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ghidrapy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ghidra.py 실행하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scriptjson_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        script.json 선택하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        적용 결과 확인하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        함수 이름이 Functions에 보이지 않는 경우
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -737,7 +984,50 @@
 
 
 
-<h1 id="todo">todo<a class="headerlink" href="#todo" title="Permanent link">&para;</a></h1>
+<h1 id="scriptjson">script.json 적용하기<a class="headerlink" href="#scriptjson" title="Permanent link">&para;</a></h1>
+<p>앞에서 <code>ghidra.py</code>를 최신 PyGhidra에서 실행할 수 있도록 수정했다면 이제 Il2CppDumper가 생성한 <code>script.json</code>을 Ghidra에 적용한다.</p>
+<p><code>script.json</code>에는 Il2CppDumper가 분석한 <strong>메서드 이름과 주소 등의 정보</strong>가 들어 있으며, <code>ghidra.py</code>는 이 정보를 읽어서 Ghidra에 적용한다.</p>
+<hr />
+<h2 id="ghidrapy">ghidra.py 실행하기<a class="headerlink" href="#ghidrapy" title="Permanent link">&para;</a></h2>
+<p>CodeBrowser에서 다음 메뉴를 열어 Script Manager로 이동한다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Window
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>└─ Script Manager
+</span></code></pre></div>
+<p>앞에서 등록해둔 <code>ghidra.py</code>를 찾아 실행한다.</p>
+<p><img alt="RunGhidraPy" src="../../assets/images/il2cpp/runGhidraPy.png" /></p>
+<p>정상적으로 실행되면 <code>script.json</code> 파일을 선택하는 창이 나타난다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>script.json from Il2cppdumper
+</span></code></pre></div>
+<p>이 창이 나타난다면 앞에서 수정한 <code>ghidra.py</code>가 정상적으로 실행된 것이다. </p>
+<hr />
+<h2 id="scriptjson_1">script.json 선택하기<a class="headerlink" href="#scriptjson_1" title="Permanent link">&para;</a></h2>
+<p>Il2CppDumper를 실행했을 때 생성된 다음 파일을 선택한다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>script.json
+</span></code></pre></div>
+<p><img alt="ScriptJSON" src="../../assets/images/il2cpp/scriptJSON.png" /></p>
+<p>파일을 선택하면 <code>ghidra.py</code>가 <code>script.json</code>의 내용을 읽어서 Ghidra에 메서드 이름과 메타데이터 정보를 적용한다.</p>
+<p><img alt="BrowserConsole" src="../../assets/images/il2cpp/browserConsole.png" /></p>
+<p>실행이 완료되면 Code Browser의 콘솔에 <code>Script finished!</code>가 출력된다.</p>
+<p>Script Manager는 이제 닫아도 된다.</p>
+<hr />
+<h2 id="_1">적용 결과 확인하기<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p><code>script.json</code>을 적용하기 전에는 함수가 다음과 같이 보일 수 있다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>FUN_18068B7D0
+</span></code></pre></div>
+<p>적용이 끝나면 같은 위치에서 다음과 같이 원래 IL2CPP 메서드의 이름을 확인할 수 있다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>PlayerController$$TryJump
+</span></code></pre></div>
+<p>즉, 기존에는 주소만 보고 추측해야 했던 함수에 Il2CppDumper가 복원한 이름 정보가 연결되는 것이다. </p>
+<hr />
+<h2 id="functions">함수 이름이 Functions에 보이지 않는 경우<a class="headerlink" href="#functions" title="Permanent link">&para;</a></h2>
+<p><code>ghidra.py</code>가 모든 정보를 반드시 Ghidra의 <strong>Function 이름으로 변경하는 것은 아니다.</strong></p>
+<p>일부 정보는 Function rename이 아니라 <strong>Label</strong> 형태로 추가될 수 있다. 따라서 <code>Symbol Tree -&gt; Functions</code>에서 원하는 이름이 바로 보이지 않는다고 해서 <code>script.json</code> 적용에 실패했다고 판단하면 안 된다. </p>
+<p>이후 함수를 찾을 때는 다음 방법들을 함께 사용하게 된다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Program Text 검색
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>Labels 확인
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>주소로 직접 이동
+</span></code></pre></div>
+<p>각 방법은 다음 페이지에서 자세히 다룬다.</p>
 
 
 
@@ -773,7 +1063,7 @@
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         
           
-          <a href="../../mono_inspection/search_code/" class="md-footer__link md-footer__link--prev" aria-label="이전: 원하는 클래스와 메서드 찾기">
+          <a href="../load_py_scripts/" class="md-footer__link md-footer__link--prev" aria-label="이전: Il2CppDumper 스크립트 등록하기">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -783,11 +1073,27 @@
                 이전
               </span>
               <div class="md-ellipsis">
-                원하는 클래스와 메서드 찾기
+                Il2CppDumper 스크립트 등록하기
               </div>
             </div>
           </a>
         
+        
+          
+          <a href="../search_code/" class="md-footer__link md-footer__link--next" aria-label="다음: 원하는 함수 찾기">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                다음
+              </span>
+              <div class="md-ellipsis">
+                원하는 함수 찾기
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
         
       </nav>
     
