@@ -77,3 +77,4 @@ nav:
   - IL2CPP 코드 분석:
     - Il2CppDumper로 분석 정보 추출하기: il2cpp_inspection/dumper.md
     - Ghidra에 GameAssembly.dll 불러오기: il2cpp_inspection/load_to_ghidra.md
+    - Il2CppDumper 스크립트 등록하기: il2cpp_inspection/load_py_scripts.md
