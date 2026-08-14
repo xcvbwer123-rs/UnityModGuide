@@ -23,7 +23,7 @@ Ghidra/
 
 ![PyGhidraInstall](../assets/images/il2cpp/pyghidraInstall.png)
 
-둘다 y를 입력하고 PyGhidra가 설치될때까지 기다리면 된다.
+둘다 y를 입력하고 PyGhidra가 설치될때까지 기다리면 된다.<br/><small>(설치가 완료되면 알아서 Ghidra가 실행된다.)</small>
 
 !!! warning "설치되어이 있는 Python은 64비트여야 한다."
     Ghidra에서 사용하는 파이썬 라이브러리는 64비트의 파이썬을 요구하기 때문에 PyGhidra를 설치하는 도중 오류가 발생할 수 있다.
