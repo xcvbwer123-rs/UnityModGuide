@@ -6,6 +6,55 @@ IL2CPP 게임에서는 `DummyDll/Assembly-CSharp.dll`이 아니라 **게임 원�
 
 ---
 
+## Ghidra 실행하기
+
+```
+Ghidra/
+└─ support/
+   └─ pyghidraRun.bat
+```
+
+이 위치에 있는 `pyghidraRun.bat`을 통해 Ghidra를 실행시킨다.
+
+!!! note
+    이 가이드에서는 이후 `ghidra.py`를 사용하기 때문에 일반 `ghidraRun.bat`이 아닌 `support/pyghidraRun.bat`으로 실행한다.
+
+만약 PyGhidra를 처음 실행시키는거라면 다음과 같이 PyGhidra를 설치할껀지 물어보는 창이 나온다.
+
+![PyGhidraInstall](../assets/images/il2cpp/pyghidraInstall.png)
+
+둘다 y를 입력하고 PyGhidra가 설치될때까지 기다리면 된다.
+
+!!! warning "설치되어이 있는 Python은 64비트여야 한다."
+    Ghidra에서 사용하는 파이썬 라이브러리는 64비트의 파이썬을 요구하기 때문에 PyGhidra를 설치하는 도중 오류가 발생할 수 있다.
+
+    ```bash
+    python -c "import platform; print(platform.architecture())"
+    ```
+
+    해당 명령어를 cmd에 실행해서 지금 설치되있는 파이썬의 비트수를 알 수 있다.
+
+??? failure "비트 수 문제로 PyGhidra 설치에 실패하고, 재설치를 시도해야 하는 경우"
+    ++win+r++ 키를 입력하여 실행창을 띄우고
+
+    ![GhidraPath](../assets/images/il2cpp/ghidraPath.png)
+
+    ```
+    %appdata%\ghidra
+    ```
+
+    를 입력하고 확인 버튼을 누른다.
+
+    그러면 다음과 같은 폴더가 열리는데 여기서 `ghidra_<버전>_<빌드>` 폴더로 들어간다.
+
+    ![GhidraFolder](../assets/images/il2cpp/ghidraFolder.png)
+
+    만악 폴더 안에 다음과 같이 `venv` 폴더가 있다면 해당 폴더를 삭제하고 다시 `pyghidraRun.bat`를 실행하면 된다
+
+    ![VenvFolder](../assets/images/il2cpp/venvFolder.png)
+
+---
+
 ## 프로젝트 만들기
 
 Ghidra를 실행한 뒤 상단 메뉴에서 `File` 버튼을 누르고 `New Project...` 버튼을 눌러 새로운 프로젝트를 생성한다.
