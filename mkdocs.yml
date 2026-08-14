@@ -75,4 +75,4 @@ nav:
     - dnSpyEx로 게임 코드 열기: mono_inspection/mono_started.md
     - 원하는 클래스와 메서드 찾기: mono_inspection/search_code.md
   - IL2CPP 코드 분석:
-    - todo: il2cpp_inspection/il2cpp_started.md
+    - Il2CppDumper로 분석 정보 추출하기: il2cpp_inspection/dumper.md
