@@ -76,3 +76,4 @@ nav:
     - 원하는 클래스와 메서드 찾기: mono_inspection/search_code.md
   - IL2CPP 코드 분석:
     - Il2CppDumper로 분석 정보 추출하기: il2cpp_inspection/dumper.md
+    - Ghidra에 GameAssembly.dll 불러오기: il2cpp_inspection/load_to_ghidra.md
